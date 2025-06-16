@@ -1,0 +1,42 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+apikey-checker-ui/node_modules
+apikey-checker-ui/.pnp
+apikey-checker-ui/.pnp.*
+apikey-checker-ui/.yarn/*
+apikey-checker-ui/!.yarn/patches
+apikey-checker-ui/!.yarn/plugins
+apikey-checker-ui/!.yarn/releases
+apikey-checker-ui/!.yarn/versions
+
+# testing
+apikey-checker-ui/coverage
+
+# next.js
+apikey-checker-ui/.next/
+apikey-checker-ui/out/
+
+# production
+apikey-checker-ui/build
+
+# misc
+apikey-checker-ui/.DS_Store
+apikey-checker-ui/*.pem
+
+# debug
+apikey-checker-ui/npm-debug.log*
+apikey-checker-ui/yarn-debug.log*
+apikey-checker-ui/yarn-error.log*
+apikey-checker-ui/.pnpm-debug.log*
+
+# env files (can opt-in for committing if needed)
+.env*
+apikey-checker-ui/.env*
+
+# vercel
+apikey-checker-ui/.vercel
+
+# typescript
+apikey-checker-ui/*.tsbuildinfo
+apikey-checker-ui/next-env.d.ts
